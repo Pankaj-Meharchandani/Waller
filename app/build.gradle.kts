@@ -32,6 +32,22 @@ android {
             "TELEGRAM_BOT_TOKEN",
             "\"${localProperties.getProperty("TELEGRAM_BOT_TOKEN") ?: ""}\""
         )
+        buildConfigField("boolean", "FDROID_BUILD", "false")
+    }
+
+    // Existing GitHub/Komi users keep com.example.waller and keep receiving
+    // updates. The F-Droid build uses in.sionque.waller (sionque.in).
+    flavorDimensions += "distribution"
+    productFlavors {
+        create("github") {
+            dimension = "distribution"
+            applicationId = "com.example.waller"
+        }
+        create("fdroid") {
+            dimension = "distribution"
+            applicationId = "in.sionque.waller"
+            buildConfigField("boolean", "FDROID_BUILD", "true")
+        }
     }
 
     buildTypes {

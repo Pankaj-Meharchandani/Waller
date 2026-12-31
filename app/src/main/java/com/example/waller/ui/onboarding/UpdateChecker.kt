@@ -15,6 +15,8 @@
 
 package com.example.waller.ui.onboarding
 
+import com.example.waller.BuildConfig
+
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import org.json.JSONArray
@@ -34,6 +36,8 @@ object UpdateChecker {
             releaseUrl: String
         ) -> Unit
     ) {
+        // F-Droid handles updates; never check GitHub in that build.
+        if (BuildConfig.FDROID_BUILD) return
         withContext(Dispatchers.IO) {
             try {
                 if (includePreReleases || isBetaVersion(currentVersion)) {
