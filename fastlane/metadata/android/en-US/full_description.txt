@@ -1,0 +1,13 @@
+Waller generates stunning gradient wallpapers for your Android device — preview, customise and apply in seconds.
+
+• 5 gradient styles: Linear, Radial, Angular, Diamond and Pastels
+• 5 visual effects: Snow, Stripes, Glass, Geometric grid and Blur, each with its own opacity
+• Pick up to 5 custom colours or let Waller generate random palettes (Dark / Neutral / Light tones)
+• Live wallpaper: set any favourite as an animated background
+• Fullscreen live preview to tweak style, angle and effects before applying
+• Favourites & history: snapshot exact looks, import/export as .wall files
+• Community marketplace of shared wallpapers (via Telegram)
+• Apply to home screen, lock screen or both; export as PNG, SVG or CSS
+• Material You dynamic colour
+
+Free and open source under GPL-3.0. No ads, no accounts.
